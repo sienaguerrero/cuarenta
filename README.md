@@ -19,6 +19,9 @@ npm run dev
 - `cuarenta-frontend/src/game/engine.ts`: the rules. Captures, caída, limpia, ronda, the 30 and 38 limits, cartón, chica, mesa, and zapatería.
 - `cuarenta-frontend/src/game/ai.ts`: El Guapo. He weighs points and cards taken against the odds that you can catch what he leaves on the table.
 - `cuarenta-frontend/src/components/`: the table, cards, scoreboard, and rules pages.
+- `cuarenta-frontend/src/components/Mesa.tsx`: the game in play. It holds the state, the timers for El Guapo's moves, toasts and speech, and what happens when you click a card.
+- `cuarenta-frontend/src/components/mesa/`: the pieces Mesa draws: each seat, the felt, the score toast, the capture chooser, the play log, and the end-of-hand result. `helpers.ts` works out which captures a card can make and how El Guapo reacts to a play.
+- `cuarenta-frontend/src/styles/`: one CSS file per block. Most are named after their class (`seat.css` styles `.seat`). `tokens.css` holds the colors, `base.css` the resets, and `animations.css` the keyframes. A block's narrow-screen rules sit at the bottom of its file. `styles.css` imports them in order, and that order is the cascade.
 
 ## Rules
 

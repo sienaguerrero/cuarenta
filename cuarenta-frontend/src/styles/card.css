@@ -1,0 +1,112 @@
+.card {
+  --w: var(--card-w);
+  --suit: var(--tinta);
+  position: relative;
+  flex: none;
+  width: var(--w);
+  aspect-ratio: 5 / 7;
+  border-radius: calc(var(--w) * 0.1);
+  background: var(--carta);
+  border: 1px solid rgba(0, 0, 0, 0.14);
+  box-shadow: 0 1px 0 rgba(0, 0, 0, 0.06), 0 3px 8px rgba(0, 0, 0, 0.2);
+  color: var(--suit);
+  font-family: var(--font-display);
+  overflow: hidden;
+  user-select: none;
+}
+.card--md {
+  --w: calc(var(--card-w) * 0.72);
+}
+.card--sm {
+  --w: 26px;
+  border-radius: 4px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.25);
+}
+.card--red {
+  --suit: var(--rojo-carta);
+}
+
+.card__corner {
+  position: absolute;
+  top: 5%;
+  left: 8%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: calc(var(--w) * 0.2);
+  line-height: 0.95;
+}
+.card__corner span:last-child {
+  font-family: var(--font-body);
+  font-size: 0.9em;
+}
+.card__corner--bottom {
+  top: auto;
+  left: auto;
+  bottom: 5%;
+  right: 8%;
+  transform: rotate(180deg);
+}
+.card--sm .card__corner {
+  inset: 0;
+  justify-content: center;
+  font-size: 10px;
+  line-height: 1.05;
+}
+
+.card__body {
+  position: absolute;
+  inset: 13% 20%;
+}
+.card__pip {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  font-family: var(--font-body);
+  font-size: calc(var(--w) * 0.22);
+  line-height: 1;
+}
+.card__pip--flip {
+  transform: translate(-50%, -50%) rotate(180deg);
+}
+.card__pip--ace {
+  font-size: calc(var(--w) * 0.52);
+}
+
+.card__court {
+  position: absolute;
+  inset: 0 14%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border: 1.5px solid var(--suit);
+  border-radius: calc(var(--w) * 0.05);
+  background: linear-gradient(
+    to bottom,
+    var(--amarillo) 0 8%,
+    var(--azul) 8% 12%,
+    var(--rojo) 12% 16%,
+    transparent 16% 84%,
+    var(--rojo) 84% 88%,
+    var(--azul) 88% 92%,
+    var(--amarillo) 92% 100%
+  );
+}
+.card__court-letter {
+  font-size: calc(var(--w) * 0.44);
+  line-height: 1;
+}
+.card__court-suit {
+  font-family: var(--font-body);
+  font-size: calc(var(--w) * 0.2);
+  line-height: 1.1;
+}
+
+.card--back {
+  background: var(--dorso) center / calc(var(--w) * 0.34) var(--azul);
+  border: calc(var(--w) * 0.055) solid var(--carta);
+  box-shadow: 0 1px 0 rgba(0, 0, 0, 0.06), 0 3px 8px rgba(0, 0, 0, 0.25), inset 0 0 0 1px rgba(255, 255, 255, 0.25);
+}
+.card--sm.card--back {
+  border-width: 2px;
+}

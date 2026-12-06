@@ -1,0 +1,47 @@
+:root {
+  --amarillo: #ffd100;
+  --azul: #034ea2;
+  --rojo: #ed1c24;
+  --azul-noche: #06264f;
+  --paja: #e8d29c;
+  --paja-oscura: #b48a3e;
+  --tinta: #17181c;
+  --rojo-carta: #c4122f;
+  --carta: #fffdf7;
+
+  --bg: #f7f0df;
+  --surface: #fffaee;
+  --text: #1f1d1a;
+  --muted: #6b6355;
+  --line: #e2d6bc;
+  --brand-ink: var(--azul);
+  --brand-shadow: var(--amarillo);
+  --warn-bg: #fff1b3;
+  --warn-text: #6a4b00;
+
+  --felt-1: #0e5bb8;
+  --felt-2: #053574;
+  --card-w: clamp(52px, 13.5vw, 86px);
+
+  --font-display: "Alfa Slab One", Georgia, serif;
+  --font-body: "Work Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --faja: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 14'><rect width='28' height='14' fill='%23ED1C24'/><path d='M0 14L7 5L14 14L21 5L28 14Z' fill='%23FFD100'/><path d='M-7 0L0 9L7 0L14 9L21 0L28 9L35 0Z' fill='%23034EA2'/></svg>");
+  --dorso: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><rect width='24' height='24' fill='%23034EA2'/><path d='M10 2h4v2h2v2h2v2h2v2h2v4h-2v2h-2v2h-2v2h-2v2h-4v-2h-2v-2h-2v-2h-2v-2h-2v-4h2v-2h2v-2h2v-2h2z' fill='%23FFD100'/><path d='M10 8h4v2h2v4h-2v2h-4v-2h-2v-4h2z' fill='%23034EA2'/><rect x='11' y='11' width='2' height='2' fill='%23ED1C24'/></svg>");
+
+  color-scheme: light dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0b1830;
+    --surface: #12223f;
+    --text: #f3ecdc;
+    --muted: #a9b3c7;
+    --line: #24365a;
+    --brand-ink: var(--amarillo);
+    --brand-shadow: var(--rojo);
+    --warn-bg: #3d3210;
+    --warn-text: #ffe17a;
+  }
+}

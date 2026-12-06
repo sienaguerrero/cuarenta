@@ -1,0 +1,73 @@
+.mesa {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 250px;
+  grid-template-areas:
+    "lucho log"
+    "rim log"
+    "you log";
+  gap: 14px 20px;
+  align-items: start;
+}
+
+.row--lucho {
+  grid-area: lucho;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  grid-template-areas: "badge hand seat";
+  align-items: center;
+  gap: 12px;
+}
+.row--lucho .lucho {
+  grid-area: badge;
+}
+.row--lucho .hand {
+  grid-area: hand;
+}
+.row--lucho .seat {
+  grid-area: seat;
+  justify-self: end;
+}
+
+.row--you {
+  grid-area: you;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  grid-template-areas: "seat hand";
+  align-items: end;
+  gap: 16px;
+}
+.row--you .seat {
+  grid-area: seat;
+}
+.row--you .you {
+  grid-area: hand;
+}
+
+@media (max-width: 920px) {
+  .mesa {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas:
+      "lucho"
+      "rim"
+      "you"
+      "log";
+  }
+}
+
+@media (max-width: 640px) {
+  .row--lucho {
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas:
+      "badge seat"
+      "hand hand";
+  }
+  .row--you {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas:
+      "hand"
+      "seat";
+  }
+  .row--you .seat {
+    width: 100%;
+  }
+}

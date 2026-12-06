@@ -1,0 +1,57 @@
+.toast {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  z-index: 5;
+  min-width: min(300px, 80%);
+  padding: 12px 22px 10px;
+  border-radius: 10px;
+  background: var(--amarillo);
+  color: var(--azul-noche);
+  text-align: center;
+  box-shadow: 6px 6px 0 var(--rojo), 0 14px 34px rgba(0, 0, 0, 0.4);
+  transform: translate(-50%, -50%) rotate(-4deg);
+  animation: stamp 0.36s cubic-bezier(0.2, 1.4, 0.4, 1) both;
+  pointer-events: none;
+}
+.toast__line {
+  display: grid;
+  grid-template-columns: auto auto;
+  justify-content: center;
+  align-items: baseline;
+  gap: 0 12px;
+}
+.toast__label {
+  font-family: var(--font-display);
+  font-size: clamp(24px, 5vw, 38px);
+  line-height: 1.1;
+}
+.toast__pts {
+  font-family: var(--font-display);
+  font-size: clamp(20px, 4vw, 28px);
+  color: var(--rojo);
+}
+.toast__line--blocked .toast__label {
+  opacity: 0.65;
+}
+.toast__line--blocked .toast__pts {
+  font-family: var(--font-body);
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--azul-noche);
+}
+.toast__gloss {
+  grid-column: 1 / -1;
+  font-size: 13px;
+  font-weight: 600;
+}
+.toast__group + .toast__group {
+  margin-top: 10px;
+}
+.toast__who {
+  margin-top: 4px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
