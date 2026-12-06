@@ -1,0 +1,51 @@
+.lede {
+  font-size: 19px;
+  font-weight: 600;
+}
+.fine {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.points-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 15px;
+}
+.points-table th,
+.points-table td {
+  padding: 7px 8px;
+  border-top: 1px solid var(--line);
+  vertical-align: top;
+  text-align: left;
+}
+.points-table th {
+  padding-left: 0;
+  white-space: nowrap;
+}
+.points-table__pts {
+  font-family: var(--font-display);
+  color: var(--rojo);
+  text-align: right !important;
+  white-space: nowrap;
+}
+
+.slang {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 8px;
+  margin: 8px 0;
+}
+.slang div {
+  padding: 8px 10px;
+  border-radius: 10px;
+  background: var(--bg);
+}
+.slang dt {
+  font-weight: 700;
+}
+.slang dd {
+  margin: 0;
+  font-size: 14px;
+  color: var(--muted);
+}

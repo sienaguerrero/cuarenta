@@ -1,0 +1,28 @@
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.main {
+  flex: 1;
+  width: 100%;
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 8px 16px 32px;
+}
+
+.display {
+  font-family: var(--font-display);
+  font-weight: 400;
+  color: var(--brand-ink);
+  text-shadow: 3px 3px 0 var(--brand-shadow);
+  font-size: clamp(34px, 7vw, 54px);
+  margin: 10px 0;
+}
+.display--hero {
+  font-size: clamp(52px, 13vw, 120px);
+  line-height: 1;
+  margin: 18px 0 12px;
+  text-shadow: 4px 4px 0 var(--brand-shadow), 8px 8px 0 var(--rojo);
+}

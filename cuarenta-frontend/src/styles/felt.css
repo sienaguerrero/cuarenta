@@ -1,0 +1,106 @@
+.rim {
+  grid-area: rim;
+  padding: 12px;
+  border-radius: 22px;
+  background: var(--faja) left top / 28px 14px;
+  box-shadow: 0 10px 30px rgba(6, 20, 45, 0.25);
+}
+.felt {
+  position: relative;
+  min-height: calc(var(--card-w) * 1.4 + 74px);
+  padding: 10px 14px 16px;
+  border-radius: 12px;
+  background: radial-gradient(120% 90% at 50% 30%, var(--felt-1), var(--felt-2));
+  box-shadow: inset 0 0 0 2px rgba(255, 255, 255, 0.08), inset 0 12px 30px rgba(0, 0, 0, 0.35);
+  color: #fff;
+}
+.felt__status {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 13px;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.78);
+}
+.felt__body {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  margin-top: 10px;
+}
+.felt__empty {
+  margin: auto;
+  font-family: var(--font-display);
+  font-size: 18px;
+  letter-spacing: 0.04em;
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.deck {
+  position: relative;
+  isolation: isolate;
+  flex: none;
+}
+.deck__under {
+  position: absolute;
+  top: 4px;
+  left: 4px;
+  z-index: -1;
+}
+.deck__empty {
+  width: calc(var(--card-w) * 0.72);
+  aspect-ratio: 5 / 7;
+  border: 2px dashed rgba(255, 255, 255, 0.25);
+  border-radius: 8px;
+}
+
+.table-cards {
+  flex: 1;
+  display: flex;
+  flex-wrap: wrap;
+  align-content: flex-start;
+  gap: 10px;
+  min-height: calc(var(--card-w) * 1.4);
+}
+.slot {
+  transition: transform 0.18s;
+}
+.slot--fresh .card {
+  box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.7), 0 3px 8px rgba(0, 0, 0, 0.25);
+}
+.slot--preview {
+  transform: translateY(-5px);
+}
+.slot--preview .card,
+.slot--taken .card {
+  outline: 3px solid var(--amarillo);
+  outline-offset: 2px;
+}
+.slot--taken {
+  animation: taken 0.95s ease-in forwards;
+}
+.slot--incoming {
+  animation: from-you 0.32s ease-out both;
+}
+.slot--from-lucho {
+  animation-name: from-lucho;
+}
+.slot--incoming .card {
+  box-shadow: 0 0 0 3px var(--rojo), 0 8px 18px rgba(0, 0, 0, 0.35);
+}
+
+@media (max-width: 640px) {
+  .rim {
+    padding: 8px;
+    border-radius: 16px;
+  }
+  .felt {
+    padding: 8px 10px 12px;
+  }
+  .felt__body {
+    gap: 10px;
+  }
+  .table-cards {
+    gap: 6px;
+  }
+}

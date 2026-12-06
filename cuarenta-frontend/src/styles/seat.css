@@ -1,0 +1,105 @@
+.seat {
+  min-width: 220px;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--surface);
+  transition: box-shadow 0.2s;
+}
+.seat--active {
+  box-shadow: 0 0 0 3px var(--amarillo);
+}
+.seat__head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.seat__name {
+  font-family: var(--font-display);
+  font-size: 18px;
+}
+.seat__chicas {
+  display: flex;
+  gap: 4px;
+  margin-left: auto;
+}
+.chica-dot {
+  width: 11px;
+  height: 11px;
+  border: 2px solid var(--muted);
+  border-radius: 50%;
+}
+.chica-dot--won {
+  background: var(--rojo);
+  border-color: var(--rojo);
+}
+.seat__score {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 42px;
+  margin-top: 6px;
+}
+.seat__points {
+  font-family: var(--font-display);
+  font-size: 30px;
+  line-height: 1;
+  color: var(--brand-ink);
+  white-space: nowrap;
+}
+.seat__points small {
+  font-family: var(--font-body);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--muted);
+}
+.seat__meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 8px;
+  margin-top: 6px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.tally {
+  display: flex;
+  align-items: center;
+}
+.tally > span + span {
+  margin-left: -13px;
+}
+.tally__perro + .tally__tanto {
+  margin-left: 4px !important;
+}
+
+.chip {
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--line);
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+.chip--dealer {
+  background: var(--azul);
+  color: #fff;
+}
+.chip--warn {
+  background: var(--warn-bg);
+  color: var(--warn-text);
+}
+.chip--event {
+  background: var(--rojo);
+  color: #fff;
+}
+
+@media (max-width: 640px) {
+  .seat {
+    min-width: 0;
+  }
+  .seat__points {
+    font-size: 24px;
+  }
+}

@@ -1,0 +1,72 @@
+.hand {
+  display: flex;
+  justify-content: center;
+}
+.hand--lucho .card + .card {
+  margin-left: calc(var(--card-w) * -0.38);
+}
+.hand--lucho {
+  min-height: calc(var(--card-w) * 1.01);
+}
+.you {
+  min-width: 0;
+}
+.hand--you {
+  gap: clamp(5px, 1.4vw, 12px);
+  min-height: calc(var(--card-w) * 1.4 + 12px);
+  padding-top: 12px;
+}
+.hand__card {
+  position: relative;
+  padding: 0;
+  border: 0;
+  background: none;
+  border-radius: calc(var(--card-w) * 0.1);
+  cursor: pointer;
+  transition: transform 0.15s;
+}
+.hand__card:hover:not(:disabled),
+.hand__card:focus-visible {
+  transform: translateY(-10px);
+}
+.hand__card:focus-visible {
+  outline: 3px solid var(--amarillo);
+  outline-offset: 3px;
+}
+.hand__card:disabled {
+  cursor: default;
+}
+.hand__card--chosen {
+  transform: translateY(-14px);
+}
+.hand__card--chosen .card {
+  outline: 3px solid var(--amarillo);
+  outline-offset: 2px;
+}
+.hand__tag {
+  position: absolute;
+  top: -9px;
+  right: -7px;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: var(--azul);
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.4;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.25);
+}
+.hand__tag--caida {
+  background: var(--rojo);
+}
+
+.turn {
+  margin: 0;
+  min-height: 1.5em;
+  text-align: center;
+  font-weight: 700;
+  color: var(--muted);
+}
+.turn--you {
+  color: var(--brand-ink);
+}

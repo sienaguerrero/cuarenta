@@ -1,0 +1,51 @@
+.sorteo {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 16px 0;
+  text-align: center;
+}
+.sorteo__how {
+  margin: 0 auto 10px;
+  max-width: 44ch;
+  color: var(--muted);
+  font-weight: 500;
+}
+.sorteo__row {
+  display: grid;
+  grid-template-columns: 100px minmax(0, 1fr);
+  align-items: center;
+  gap: 12px;
+  min-height: calc(var(--card-w) * 1.01 + 12px);
+  margin: 12px 0;
+}
+.sorteo__who {
+  font-family: var(--font-display);
+  text-align: right;
+}
+.sorteo__cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.sorteo__card {
+  animation: from-lucho 0.3s ease-out both;
+}
+.sorteo__card--hit .card {
+  outline: 3px solid var(--amarillo);
+  outline-offset: 2px;
+  box-shadow: 0 0 0 7px rgba(255, 209, 0, 0.35);
+}
+.sorteo__result {
+  min-height: 1.5em;
+  font-size: 18px;
+  font-weight: 700;
+}
+.sorteo__actions {
+  margin-top: 8px;
+}
+
+@media (max-width: 640px) {
+  .sorteo__row {
+    grid-template-columns: 70px minmax(0, 1fr);
+  }
+}

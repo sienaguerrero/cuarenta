@@ -1,0 +1,58 @@
+@keyframes deal-in {
+  from {
+    opacity: 0;
+    transform: translateY(40px) rotate(0deg);
+  }
+}
+@keyframes from-you {
+  from {
+    opacity: 0;
+    transform: translateY(46px) scale(0.92);
+  }
+}
+@keyframes from-lucho {
+  from {
+    opacity: 0;
+    transform: translateY(-46px) scale(0.92);
+  }
+}
+@keyframes taken {
+  0% {
+    transform: none;
+  }
+  45% {
+    transform: translateY(-8px) scale(1.04);
+  }
+  100% {
+    opacity: 0.1;
+    transform: translateY(-2px) scale(0.9);
+  }
+}
+@keyframes stamp {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -50%) rotate(-12deg) scale(1.6);
+  }
+}
+@keyframes pop {
+  from {
+    opacity: 0;
+    transform: scale(0.92);
+  }
+}
+@keyframes slide-up {
+  from {
+    opacity: 0;
+    transform: translate(-50%, 20px);
+  }
+}
+@keyframes fade {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes bob {
+  50% {
+    transform: translateY(-4px) rotate(-4deg);
+  }
+}

@@ -1,0 +1,24 @@
+.footer {
+  margin-top: 32px;
+  background: var(--azul-noche);
+  color: #f3ecdc;
+}
+.footer__inner {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 22px 16px 28px;
+  text-align: center;
+}
+.footer__dedication {
+  margin: 0 0 10px;
+  font-size: 16px;
+  font-style: italic;
+}
+.footer__credit {
+  margin: 0;
+  font-size: 14px;
+  opacity: 0.85;
+}
+.footer a {
+  color: var(--amarillo);
+}

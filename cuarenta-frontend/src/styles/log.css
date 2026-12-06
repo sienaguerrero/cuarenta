@@ -1,0 +1,57 @@
+.log {
+  grid-area: log;
+  max-height: 72vh;
+  overflow: auto;
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--surface);
+}
+.log__title {
+  margin: 0 0 8px;
+  font-family: var(--font-display);
+  font-size: 18px;
+  font-weight: 400;
+}
+.log__empty {
+  margin: 0;
+  font-size: 14px;
+  color: var(--muted);
+}
+.log__list {
+  display: grid;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.log__item {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0 8px;
+  padding: 6px 10px;
+  border-left: 4px solid var(--azul);
+  border-radius: 8px;
+  background: var(--bg);
+}
+.log__item--lucho {
+  border-left-color: var(--rojo);
+}
+.log__who {
+  grid-column: 1 / -1;
+  font-size: 12px;
+  color: var(--muted);
+}
+.log__what {
+  font-weight: 700;
+}
+.log__pts {
+  font-family: var(--font-display);
+  color: var(--rojo);
+}
+
+@media (max-width: 920px) {
+  .log {
+    max-height: none;
+  }
+}

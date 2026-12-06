@@ -1,0 +1,72 @@
+.btn {
+  border: 2px solid transparent;
+  border-radius: 999px;
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.12s, box-shadow 0.12s, background-color 0.12s;
+}
+.btn:focus-visible {
+  outline: 3px solid var(--amarillo);
+  outline-offset: 3px;
+}
+.btn--primary {
+  background: var(--amarillo);
+  color: var(--azul-noche);
+  box-shadow: 0 4px 0 var(--rojo);
+}
+.btn--secondary {
+  background: var(--azul);
+  color: #fff;
+  box-shadow: 0 4px 0 var(--azul-noche);
+}
+.btn--primary:hover,
+.btn--secondary:hover {
+  transform: translateY(-1px);
+}
+.btn--primary:active,
+.btn--secondary:active {
+  transform: translateY(3px);
+  box-shadow: 0 1px 0 var(--rojo);
+}
+.btn--ghost,
+.btn--lang {
+  background: transparent;
+  border-color: var(--line);
+}
+.btn--ghost:hover,
+.btn--lang:hover {
+  background: var(--surface);
+}
+.btn--lang {
+  background: var(--surface);
+}
+.btn--sm {
+  padding: 7px 14px;
+  font-size: 14px;
+}
+
+.link-button {
+  border: 0;
+  background: none;
+  text-decoration: underline;
+  cursor: pointer;
+  color: var(--muted);
+  padding: 8px;
+  margin-top: 6px;
+}
+
+.icon-button {
+  width: 40px;
+  height: 40px;
+  border: 0;
+  border-radius: 50%;
+  background: none;
+  font-size: 28px;
+  line-height: 1;
+  cursor: pointer;
+}
+.icon-button:hover {
+  background: var(--line);
+}

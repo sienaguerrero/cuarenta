@@ -1,0 +1,48 @@
+.modal {
+  width: min(700px, calc(100vw - 32px));
+  max-height: calc(100vh - 48px);
+  padding: 0;
+  border: 0;
+  border-radius: 18px;
+  background: var(--surface);
+  color: var(--text);
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.45);
+}
+.modal::backdrop {
+  background: rgba(6, 20, 45, 0.6);
+}
+.modal__inner {
+  display: flex;
+  flex-direction: column;
+  max-height: calc(100vh - 48px);
+}
+.modal__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 16px 12px 22px;
+  border-bottom: 6px solid;
+  border-image: linear-gradient(to right, var(--amarillo) 0 50%, var(--azul) 50% 75%, var(--rojo) 75%) 1;
+}
+.modal__head h2 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 26px;
+  font-weight: 400;
+  color: var(--brand-ink);
+}
+.modal__body {
+  overflow: auto;
+  padding: 6px 22px 22px;
+  line-height: 1.55;
+}
+.modal__body h3 {
+  margin: 20px 0 4px;
+  font-family: var(--font-display);
+  font-size: 18px;
+  font-weight: 400;
+  color: var(--brand-ink);
+}
+.modal__body ul {
+  padding-left: 20px;
+}

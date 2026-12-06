@@ -1,0 +1,19 @@
+.bandera {
+  display: grid;
+  grid-template-rows: 2fr 1fr 1fr;
+  height: 12px;
+}
+.bandera__amarillo {
+  background: var(--amarillo);
+}
+.bandera__azul {
+  background: var(--azul);
+}
+.bandera__rojo {
+  background: var(--rojo);
+}
+
+.faja {
+  height: 14px;
+  background: var(--faja) repeat-x left center / 28px 14px;
+}
