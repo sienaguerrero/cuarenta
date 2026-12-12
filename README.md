@@ -12,6 +12,8 @@ npm install
 npm run dev
 ```
 
+Save a file in `cuarenta-frontend/src` and the open page updates on its own. Once `npm install` has run, this works offline, except that the Google fonts fall back to system ones. When `package-lock.json` changes, run `npm install` again while you're online.
+
 `npm test` runs the rules engine tests. `npm run build` writes a static site to `cuarenta-frontend/dist`.
 
 ## Where things live
