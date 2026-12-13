@@ -32,6 +32,12 @@
   color-scheme: light dark;
 }
 
+@media (min-width: 641px) and (max-height: 480px) {
+  :root {
+    --card-w: 60px;
+  }
+}
+
 @media (prefers-color-scheme: dark) {
   :root {
     --bg: #0b1830;
