@@ -4,13 +4,21 @@ updates:
     directory: /cuarenta-frontend
     schedule:
       interval: weekly
+      day: saturday
+      time: "06:00"
+      timezone: America/Los_Angeles
     commit-message:
       prefix: build(deps)
     groups:
+      minor-and-patch:
+        patterns: ["*"]
+        update-types: ["minor", "patch"]
       react:
         patterns: ["react", "react-dom", "@types/react", "@types/react-dom"]
+        update-types: ["major"]
       vite:
         patterns: ["vite", "@vitejs/plugin-react"]
+        update-types: ["major"]
     ignore:
       - dependency-name: typescript
         versions: [">=6.1.0"]
@@ -19,5 +27,13 @@ updates:
     directory: /
     schedule:
       interval: weekly
+      day: saturday
+      time: "06:00"
+      timezone: America/Los_Angeles
+    groups:
+      minor-and-patch:
+        patterns: ["*"]
+        exclude-patterns: ["actions/deploy-pages"]
+        update-types: ["minor", "patch"]
     commit-message:
       prefix: ci(deps)
